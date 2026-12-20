@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foasalsa"
+version = "0.1.0"
+description = "A-format to FOA conversion and SALSA features for FOA audio"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["foasalsa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
